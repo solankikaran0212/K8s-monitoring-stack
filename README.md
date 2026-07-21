@@ -56,7 +56,7 @@ kubectl port-forward -n monitoring svc/monitoring-grafana 3000:80
 Import `monitoring/grafana-dashboard.json` in Grafana to get request rate,
 p95 latency, pod CPU, and restart count in one place.
 
-## Things worth pointing out in an interview
+## Things worth pointing out
 
 - `/health` and `/ready` are split on purpose - liveness restarts the pod,
   readiness just pulls it out of the Service rotation. Conflating them is a
